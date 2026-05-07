@@ -1,4 +1,4 @@
-# Monte Carlo LLM Evaluation — Complete Project
+# Monte Carlo LLM Evaluation 
 
 A production-ready implementation of Monte Carlo simulation for evaluating
 Large Language Model quality. Runs N stochastic trials per prompt, scores
