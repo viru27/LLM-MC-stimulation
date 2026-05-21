@@ -37,7 +37,7 @@ def generate_report(
         f"|--------|-------|",
         f"| Overall mean score | **{overall.mean_of_means:.2f} / 10** |",
         f"| Score std deviation | {overall.overall_std:.2f} |",
-        f"| P(score ≥ 7) — "good" answer rate | **{overall.avg_p_good:.0%}** |",
+        f'| P(score >= 7) — "good" answer rate | **{overall.avg_p_good:.0%}** |',
         f"| Average stability index | {overall.avg_stability:.2f} / 1.00 |",
         f"| Questions evaluated | {overall.n_questions} |",
         f"",
