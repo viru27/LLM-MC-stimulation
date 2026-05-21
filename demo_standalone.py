@@ -13,10 +13,10 @@ import os, sys, json, math, random
 
 # Try matplotlib
 try:
-    import matplotlib
+    import matplotlib  # type: ignore[import-untyped]
     matplotlib.use("Agg")
-    import matplotlib.pyplot as plt
-    import matplotlib.patches as mpatches
+    import matplotlib.pyplot as plt  # type: ignore[import-untyped]
+    import matplotlib.patches as mpatches  # type: ignore[import-untyped]
     HAS_MPL = True
 except ImportError:
     HAS_MPL = False

@@ -9,7 +9,7 @@
 #   - Keeps calling code clean
 
 import time
-import anthropic
+import anthropic # # type: ignore[import-untyped]
 from config import ANTHROPIC_API_KEY
 
 
